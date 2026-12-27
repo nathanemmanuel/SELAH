@@ -116,7 +116,7 @@ fun TodayScreen() {
                 Text("Your prayer time", color = Ink, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
             }
             Surface(shape = CircleShape, color = SageLight, modifier = Modifier.size(44.dp), onClick = {}) {
-                Box(Alignment.Center) { Icon(Icons.Rounded.NotificationsNone, null, tint = Ink) }
+                Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { Icon(Icons.Rounded.NotificationsNone, null, tint = Ink) }
             }
         }
 
@@ -125,7 +125,7 @@ fun TodayScreen() {
             Column(Modifier.padding(20.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Surface(shape = CircleShape, color = Gold.copy(alpha = .18f), modifier = Modifier.size(42.dp)) {
-                        Box(Alignment.Center) { Icon(Icons.Rounded.SelfImprovement, null, tint = Color(0xFF9A783D)) }
+                        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { Icon(Icons.Rounded.SelfImprovement, null, tint = Color(0xFF9A783D)) }
                     }
                     Spacer(Modifier.width(12.dp))
                     Column(Modifier.weight(1f)) {
